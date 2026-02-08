@@ -1,0 +1,17 @@
+{
+  "name": "StockWB Pro v6.2",
+  "short_name": "StockWB",
+  "description": "Sistema de Gestão de Estoque e Orçamentos Offline",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/ios-filled/512/lion.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
